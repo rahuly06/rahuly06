@@ -1,18 +1,55 @@
-# 💫 About Me:
-I am currently working on understanding perception systems for autonomous systems. Other thing that I am doing as a side-project is creating an ETL data pipeline for a real industry application.<br>I studied autonomous systems at Ingolstadt University and that is where I got interested in ML and data science. MY thesis on data-driven machine learning modelling for vehicle dynamics in collaboration with VW and MOIA gave in insights of applying data driven approaches on physical systems.<br>I am excited to collaborate on ML/AI, data science topics.
+<div align="center">
 
+# Rahul Yadav
+### Machine Learning Engineer · Applied AI · Autonomous Systems
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rahul_y06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-yadav-06012000ai/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yrahuly2000@gmail.com) 
+Building practical ML systems, from multimodal perception and vehicle dynamics to LLM-powered workflows and scalable training.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=plastic&logo=confluence&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rahuly06&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=rahuly06&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rahuly06&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://rahuly06.github.io/github-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-yadav-06012000ai/)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yrahuly2000@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=rahuly06&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👋 About me
+
+I'm an **M.Eng. graduate in AI Engineering of Autonomous Systems** from Technische Hochschule Ingolstadt, with a background in mechanical engineering and experience across **Volkswagen/MOIA, Keysight, and Toyo Engineering**.
+
+- 🚘 **Autonomous systems:** vehicle dynamics modeling, simulation-in-the-loop, LiDAR–camera fusion and BEV perception.
+- 🧠 **Applied AI:** deep learning, time-series modeling, computer vision, and LLM-driven engineering workflows.
+- ⚙️ **ML engineering:** PyTorch, experiment tracking, distributed training, and inference optimization.
+- 🤝 **Open to:** collaboration on applied ML, AI engineering and intelligent automation.
+
+### 🚀 Selected work
+
+| Project | What I built / learned | Stack |
+| --- | --- | --- |
+| [**KITTI LiDAR–Camera BEV Detection**](https://github.com/rahuly06/kitti-lidar-detection) | Fused camera and LiDAR features for vehicle detection. **Validation diagnostic F1: 0.815 → 0.885** on 293 held-out frames (not official KITTI AP). | Python, PyTorch, OpenCV, BEV |
+| [**Distributed GPU Training Pipeline**](https://github.com/rahuly06/ddp-pipeline) | ResNet18/CIFAR-10 training with PyTorch DDP and MLflow. **Single-worker training verified**; multi-GPU benchmarking is planned. | PyTorch, CUDA, DDP, MLflow |
+| [**Traffic Sign Recognition**](https://github.com/rahuly06/traffic-sign-recognition) | CNN classification on GTSRB, plus YOLO-based sign detection. Repository reports **>99% test accuracy** on cropped sign images. | PyTorch, CNN, YOLO |
+| [**African Animal Classifier**](https://github.com/rahuly06/African-animal-classifier) | Image-classification workflow with ResNet18 transfer learning and local FastAPI deployment; repository reports **93% accuracy**. | Python, ResNet18, FastAPI |
+
+### 🔬 Industry and research highlights
+
+- **Volkswagen ADMT / MOIA — Master's thesis:** developed an LSTM-based, physics-informed vehicle dynamics model using CAN signals, with **R² > 0.90** for modeled signals in open-loop evaluation; integrated it into an in-house simulator for closed-loop scenarios with the self-driving stack.
+- **MOIA — LLM-based scenario analysis:** explored automated simulation-output assessment against expected behaviors, test conditions and failure scenarios.
+- **Keysight — SimulationX:** worked on vehicle dynamics modeling, energy-consumption simulation and OpenCRG road-surface integration.
+
+*These projects and industrial experiences describe different kinds of work; proprietary employer code and data are not represented as public repositories.*
+
+### 🧰 Tools and technologies
+
+**Languages:** Python · C++  
+**Machine learning:** PyTorch · scikit-learn · NumPy · pandas · RNNs/LSTMs · CNNs · Transformers  
+**Perception:** OpenCV · YOLO · LiDAR–camera fusion · sensor processing  
+**ML engineering:** MLflow · DVC · Docker · CUDA · PyTorch DDP · ONNX · TensorRT  
+**LLM workflows:** LangChain · LangGraph · OpenAI / Gemini / Claude APIs  
+**Collaboration:** Git · GitHub · Jira · Confluence · Agile/Scrum
+
+### 📫 Let's connect
+
+Interested in applied AI, autonomous systems, ML engineering or a technical collaboration? Reach me via [LinkedIn](https://www.linkedin.com/in/rahul-yadav-06012000ai/) or [email](mailto:yrahuly2000@gmail.com).
+
+<sub>Last reviewed: December 2026 · Project metrics reflect the specific evaluations reported in the linked repositories or my CV.</sub>
