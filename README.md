@@ -3,7 +3,7 @@
 # Rahul Yadav
 ### Machine Learning Engineer · Applied AI · Autonomous Systems
 
-Building practical ML systems, from multimodal perception and vehicle dynamics to LLM-powered workflows and scalable training.
+I build machine learning systems for autonomous driving and applied AI. My work spans sensor fusion, vehicle dynamics and distributed training.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://rahuly06.github.io/github-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-yadav-06012000ai/)
@@ -24,12 +24,19 @@ I'm an **M.Eng. graduate in AI Engineering of Autonomous Systems** from Technisc
 
 ### 🚀 Selected work
 
+My [KITTI experiment](https://github.com/rahuly06/kitti-lidar-detection) asks how much camera color helps a LiDAR detector locate cars. The [training pipeline](https://github.com/rahuly06/ddp-pipeline) shows how I track model runs and prepare for multi-GPU experiments.
+
 | Project | What I built / learned | Stack |
 | --- | --- | --- |
 | [**KITTI LiDAR–Camera BEV Detection**](https://github.com/rahuly06/kitti-lidar-detection) | Fused camera and LiDAR features for vehicle detection. **Validation diagnostic F1: 0.815 → 0.885** on 293 held-out frames (not official KITTI AP). | Python, PyTorch, OpenCV, BEV |
 | [**Distributed GPU Training Pipeline**](https://github.com/rahuly06/ddp-pipeline) | ResNet18/CIFAR-10 training with PyTorch DDP and MLflow. **Single-worker training verified**; multi-GPU benchmarking is planned. | PyTorch, CUDA, DDP, MLflow |
 | [**Traffic Sign Recognition**](https://github.com/rahuly06/traffic-sign-recognition) | CNN classification on GTSRB, plus YOLO-based sign detection. Repository reports **>99% test accuracy** on cropped sign images. | PyTorch, CNN, YOLO |
 | [**African Animal Classifier**](https://github.com/rahuly06/African-animal-classifier) | Image-classification workflow with ResNet18 transfer learning and local FastAPI deployment; repository reports **93% accuracy**. | Python, ResNet18, FastAPI |
+
+### More projects
+
+- [Language tutor](https://github.com/rahuly06/language-tutor) — Practice conversations with adjustable proficiency and tutoring modes in Gradio.
+- [Spidy](https://github.com/rahuly06/Spidy) — Explore tabular Q-learning and deep Q-networks in a custom Gymnasium environment.
 
 ### 🔬 Industry and research highlights
 
